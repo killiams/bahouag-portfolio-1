@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Williams</title>
+    <!-- FontAwesome pour toutes les icônes de la maquette -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- BOUTONS DE CONTRÔLE -->
+    <div class="controls-panel">
+        <button class="control-btn" id="langBtn" aria-label="Changer de langue">FR</button>
+        <button class="control-btn" id="themeBtn" aria-label="Changer de thème"><i class="fa-solid fa-sun"></i></button>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="side-nav">
+        <div class="nav-links">
+            <a href="#home" class="nav-item active" data-key="nav-home" data-tooltip="Home"><i class="fa-solid fa-house"></i></a>
+            <a href="#about" class="nav-item" data-key="nav-about" data-tooltip="About"><i class="fa-solid fa-user"></i></a>
+            <a href="#projects" class="nav-item" data-key="nav-projects" data-tooltip="Projects"><i class="fa-solid fa-briefcase"></i></a>
+            <a href="#skills" class="nav-item" data-key="nav-skills" data-tooltip="Skills"><i class="fa-solid fa-graduation-cap"></i></a>
+            <a href="#contact" class="nav-item" data-key="nav-contact" data-tooltip="Contact"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </nav>
+
+    <!-- ACCUEIL -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="profile-avatar">
+                <img src="M.png" alt="mon profil">
+            </div>
+            <h1 class="gradient-text" data-key="hero-welcome">Salut, je suis Williams</h1>
+            <h2><span data-key="hero-sub">Je suis</span> <span id="typewriter"></span></h2>
+            <p class="hero-description" data-key="hero-desc">
+                Je crée de magnifiques expériences web adaptatives à l'aide de technologies modernes. Passionné par le code propre et le design centré sur l'utilisateur.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary" data-key="btn-work">Voir mes projets</a>
+                <a href="#contact" class="btn btn-secondary" data-key="btn-contact-me">Me Contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section-container">
+        <h2 class="section-title"><span class="blue-accent" data-key="about-title-accent">À Propos</span> <span data-key="about-title-main">de moi</span></h2>
+        <div class="about-wrapper">
+            <div class="about-text">
+                <h3 data-key="about-subtitle">Qui est BAHOUAG Kévin Williams ?</h3>
+                
+                <!--  -->
+                <div class="education-box">
+                    <div class="education-logo-container">
+                        <img src="logo_iut (1).jpeg" alt="Logo IUT de Douala" ">
+                    </div>
+                    <div class="education-details">
+                        <h4 data-key="edu-title">IUT de Douala</h4>
+                        <p data-key="edu-desc">Étudiant en Génie Informatique</p>
+                        <span data-key="edu-date">En cours de formation</span>
+                    </div>
+                </div>
+                <p data-key="about-p1">
+                    Je suis un designer et développeur débutant poussé par la curiosité et le désir de concevoir des outils qui font la différence, liant esthétique et performances web.
+                </p>
+                <p data-key="about-p2">
+                    Mon processus est entièrement centré sur l'expérience utilisateur. Je pense qu'un excellent produit ne se résume pas à son apparence, mais à la fluidité de sa prise en main par le public.
+                </p>
+                <a href="#" class="btn btn-primary" data-key="btn-cv">Télécharger le CV</a>
+            </div>
+            <div class="about-visual">
+                <i class="fa-solid fa-code-branch" style="font-size: 3.2rem; color: #38bdf8; margin-bottom: 15px;"></i>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label" data-key="stat-projects">Projets</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1+</span>
+                        <span class="stat-label" data-key="stat-exp">Ans d'Exp.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projects" class="section-container">
+        <h2 class="section-title" data-key="title-projects">Projets à la Une</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <a href="Acc_Perfect_Car.html"><div class="project-image"><img src="t.png" alt="Project 1" ></div></a>
+                <div class="project-info">
+                    <h3 data-key="p1-title">Perfect Car</h3>
+                    <p data-key="p1-desc">Un site web de vente de voitures au design dynamique pour les passionnés et amateurs de voitures de luxe.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <a href="dex.html"><div class="project-image"><img src="IMG-20260421-WA0140.jpg" alt="Project 2"></div></a>
+                <div class="project-info">
+                    <h3 data-key="p2-title">IT Express</h3>
+                    <p data-key="p2-desc">Un site web de réservation de tickets de bus de voyage à travers les villes du Cameroun. En collaboration avec <b>M. Abdoulkader Ibrahim</b></p>
+                </div>
+            </div>
+            <div class="project-card">
+                <a href="final.py"><div class="project-image"><img src="1_3IcLSFuT8PQg4cUBaRXH1A.png" alt="Project 3"></div></a>
+                <div class="project-info">
+                    <h3 data-key="p3-title">Scolarity Connect</h3>
+                    <p data-key="p3-desc">Une application système locale qui s'occupe de la gestion des étudiants, des cours et des notes d'un établissement scolaire.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-container">
+        <div class="skills-wrapper">
+            <div class="skills-visual">
+                <div class="floating-icons">
+                    <div class="f-icon html-icon"><i class="fa-brands fa-html5 html-color"></i> HTML</div>
+                    <div class="f-icon css-icon"><i class="fa-brands fa-css3-alt css-color"></i> CSS</div>
+                    <div class="f-icon js-icon"><i class="fa-brands fa-js js-color"></i> JavaScript</div>
+                    <div class="f-icon figma-icon"><i class="fa-brands fa-figma figma-color"></i> Figma</div>
+                    <div class="f-icon python-icon"><i class="fa-brands fa-python python-color"></i> Python</div>
+                    <div class="f-icon sql-icon"><i class="fa-solid fa-database database-color"></i> SQL</div>
+                    <div class="f-icon github-icon"><i class="fa-brands fa-github github-color"></i> Github</div>
+                    <div class="f-icon C-icon"><i class="fa-solid fa-code C-color "></i> C/C++</div>
+                    <div class="f-icon terminal-icon"><i class="fa-solid fa-terminal terminal-color"></i> Bash</div>
+                </div>
+                
+                <div class="hand-container">
+                    <img src="file_00000000007871f497a3aff968cd02b0.png" alt="Robotic Hand" class="robotic-hand-img" onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400'">
+                </div>
+            </div>
+
+            <div class="skills-content">
+                <h2 class="section-title"><span class="blue-accent" data-key="title-my">Mes</span> <span data-key="title-skills">Compétences</span></h2>
+                <p class="skills-description" data-key="skills-desc">
+                    Je conçois des applications complexes en exploitant des méthodologies web avancées. Voici une projection de mes compétences actuelles.
+                </p>
+                <div class="progress-bars-container">
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-brands fa-html5 skill-icon html-color"></i> HTML</span><span class="skill-percentage">90%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="90%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-brands fa-css3-alt skill-icon css-color"></i> CSS</span><span class="skill-percentage">75%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="75%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-brands fa-js skill-icon js-color"></i> JavaScript</span><span class="skill-percentage">50%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="50%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-brands fa-figma skill-icon figma-color"></i> Figma</span><span class="skill-percentage">50%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="50%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-brands fa-python skill-icon python-color"></i> Python</span><span class="skill-percentage">50%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="50%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-solid fa-database database-color"></i> SQL</span><span class="skill-percentage">60%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="60%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-solid fa-code C-color"></i> C/C++</span><span class="skill-percentage">50%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="50%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-solid fa-terminal terminal-color"></i> Bash</span><span class="skill-percentage">40%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="40%"></span></div>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-info"><span><i class="fa-brands fa-github github-color"></i> Github</span><span class="skill-percentage">60%</span></div>
+                        <div class="progress-line"><span class="progress-fill" data-width="60%"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-wrapper">
+            <div class="contact-socials">
+                <h3 data-key="social-title">Profils sociaux</h3>
+                <p data-key="social-desc">N'hésitez pas à me contacter sur mes réseaux sociaux ou directement via le formulaire de contact.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/ZenWilliams" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/237675863948?text=Bonjour%20je%20vous%20contacte%20suite%20à%20la%20viste%20de%20votre%20portfolio" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:bahouagk@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/kil.liams" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message envoyé !');">
+                <input type="text" placeholder="Nom" id="form-name" required>
+                <input type="email" placeholder="Email" id="form-email" required>
+                <textarea placeholder="Votre message" id="form-msg" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary" data-key="btn-send">Envoyer l'E-mail</button>
+            </form>
+        </div>
+    </section>
+
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <!-- LOGIQUE JAVASCRIPT -->
+    <script>
+        const translations = {
+            en: {
+                "nav-home": "Home", "nav-about": "About", "nav-projects": "Projects", "nav-skills": "Skills", "nav-contact": "Contact",
+                "hero-welcome": "Hi, I'm <span class='gradient-text'>Williams</span>", "hero-sub": "I'm a",
+                "hero-desc": "I create beautiful, responsive web experiences using modern technologies. Passionate about clean code and user-centered design.",
+                "btn-work": "View my projects", "btn-contact-me": "Contact Me", "btn-cv": "Download CV",
+                "about-title-accent": "About", "about-title-main": "Me", "about-subtitle": "Who is BAHOUAG Kévin Williams ?",
+                "about-p1": "I am a junior designer and developer driven by curiosity and the desire to build things that matter. I bridge the gap between aesthetics and performance.",
+                "about-p2": "My process is completely centered around the user experience. I believe that a great digital product is not just about how beautiful it looks, but more importantly about how it effectively works and feels in the hands of people.",
+                "edu-title": "IUT of Douala", "edu-desc": "Computer Engineering Student", "edu-date": "Currently enrolled",
+                "stat-projects": "Projects", "stat-exp": "Years Exp.", "title-projects": "Featured Projects",
+                "p1-title": "Perfect Car", "p1-desc": "A dynamically designed car sales website for luxury car enthusiasts and lovers.",
+                "p2-title": "IT Express", "p2-desc": "A website for booking bus tickets for travel accross the cities of Cameroon. In collaboration with Mr. Abdoulkader Ibrahim",
+                "p3-title": "Scolarity Connect", "p3-desc": "A local system application that handles the management of students, courses, and grades for a school.",
+                "title-my": "My", "title-skills": "Skills",
+                "skills-desc": "I build complex applications utilizing cutting-edge web methodologies. Here is a baseline projection of my stack competency.",
+                "social-title": "Social profiles", "social-desc": "Feel free to reach out on my social media profiles or directly via the contact form.",
+                "btn-send": "Send Email", "input-name": "Name", "input-msg": "Message"
+            },
+            fr: {
+                "nav-home": "Accueil", "nav-about": "À Propos", "nav-projects": "Projets", "nav-skills": "Compétences", "nav-contact": "Contact",
+                "hero-welcome": "Salut, je suis <span class='gradient-text'>Williams</span>", "hero-sub": "Je suis",
+                "hero-desc": "Je crée de magnifiques expériences web adaptatives à l'aide de technologies modernes. Passionné par le code propre et le design centré sur l'utilisateur.",
+                "btn-work": "Voir mes projets", "btn-contact-me": "Me Contacter", "btn-cv": "Télécharger le CV",
+                "about-title-accent": "À Propos", "about-title-main": "de moi", "about-subtitle": "Qui est BAHOUAG Kévin Williams ?",
+                "about-p1": "Je suis un designer et développeur débutant poussé par la curiosité et le désir de concevoir des outils qui font la différence, liant esthétique et performances web.",
+                "about-p2": "Mon processus est entièrement centré sur l'expérience utilisateur. Je pense qu'un excellent produit ne se résume pas à son apparence, mais à la fluidité de sa prise en main par le public.",
+                "edu-title": "IUT de Douala", "edu-desc": "Étudiant en Génie Informatique", "edu-date": "En cours de formation",
+                "stat-projects": "Projets", "stat-exp": "Ans d'Exp.", "title-projects": "Projets à la Une",
+                "p1-title": "Perfect Car", "p1-desc": "Un site web de vente de voitures au design dynamique pour les passionnés et amateurs de voitures de luxe.",
+                "p2-title": "IT Express", "p2-desc": "Un site web de réservation de tickets de bus de voyage à travers les villes du Cameroun. En collaboration avec M. Abdoulkader Ibrahim",
+                "p3-title": "Scolarity Connect", "p3-desc": "Une application système locale qui s'occupe de la gestion des étudiants, des cours et des notes d'un établissement scolaire.",
+                "title-my": "Mes", "title-skills": "Compétences",
+                "skills-desc": "Je conçois des applications complexes en exploitant des méthodologies web avancées. Voici une projection de mes compétences actuelles.",
+                "social-title": "Profils sociaux", "social-desc": "N'hésitez pas à me contacter sur mes réseaux sociaux ou directement via le formulaire de contact.",
+                "btn-send": "Envoyer l'E-mail", "input-name": "Nom", "input-msg": "Votre message"
+            }
+        };
+
+        const typewriterWords = {
+            fr: ["Développeur Web", "Designer UI/UX", "Étudiant en Génie Informatique"],
+            en: ["Web Developer", "UI/UX Designer", "Computer Engineering Student"]
+        };
+
+        let currentLang = "fr";
+        let currentTheme = "dark";
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let skillsAnimated = false;
+
+        const langBtn = document.getElementById("langBtn");
+        function updateLanguageDOM() {
+            langBtn.textContent = currentLang === "en" ? "FR" : "EN";
+            
+            document.querySelectorAll("[data-key]").forEach(el => {
+                const key = el.getAttribute("data-key");
+                if (translations[currentLang][key]) {
+                    if (el.hasAttribute("data-tooltip")) {
+                        el.setAttribute("data-tooltip", translations[currentLang][key]);
+                    } else {
+                        el.innerHTML = translations[currentLang][key];
+                    }
+                }
+            });
+
+            document.getElementById("form-name").placeholder = translations[currentLang]["input-name"] || "Nom";
+            document.getElementById("form-msg").placeholder = translations[currentLang]["input-msg"] || "Votre message";
+        }
+
+        langBtn.addEventListener("click", () => {
+            currentLang = currentLang === "en" ? "fr" : "en";
+            updateLanguageDOM();
+            wordIndex = 0;
+            charIndex = 0;
+            isDeleting = false;
+        });
+
+        const themeBtn = document.getElementById("themeBtn");
+        themeBtn.addEventListener("click", () => {
+            currentTheme = currentTheme === "dark" ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", currentTheme);
+            themeBtn.innerHTML = currentTheme === "dark" ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+        });
+
+        const typewriterElement = document.getElementById("typewriter");
+        function type() {
+            const currentWords = typewriterWords[currentLang];
+            const currentWord = currentWords[wordIndex];
+            
+            if (isDeleting) {
+                typewriterElement.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterElement.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = 100;
+            if (isDeleting) typeSpeed /= 2;
+
+            if (!isDeleting && charIndex === currentWord.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % currentWords.length;
+                typeSpeed = 400;
+            }
+            setTimeout(type, typeSpeed);
+        }
+
+        const sections = document.querySelectorAll("section");
+        const navItems = document.querySelectorAll(".nav-item");
+        const progressFills = document.querySelectorAll(".progress-fill");
+        const backToTopBtn = document.getElementById("backToTop");
+
+        function checkSkillsAnimation() {
+            const skillsSection = document.getElementById("skills");
+            if (!skillsSection) return;
+            if (!skillsAnimated && window.pageYOffset >= skillsSection.offsetTop - window.innerHeight + 120) {
+                progressFills.forEach(fill => {
+                    fill.style.width = fill.getAttribute("data-width");
+                });
+                skillsAnimated = true;
+            }
+        }
+
+        window.addEventListener("scroll", () => {
+            const scrollPos = window.pageYOffset;
+            backToTopBtn.classList.toggle("show", scrollPos > 450);
+
+            let current = "";
+            sections.forEach(section => {
+                if (scrollPos >= section.offsetTop - section.clientHeight / 3.5) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove("active");
+                if (item.getAttribute("href").includes(current)) item.classList.add("active");
+            });
+
+            checkSkillsAnimation();
+        });
+
+        document.addEventListener("DOMContentLoaded", () => {
+            updateLanguageDOM();
+            type();
+            setTimeout(checkSkillsAnimation, 400);
+        });
+    </script>
+</body>
+</html>

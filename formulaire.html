@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formulaire.css">
+<script type="text/javascript" src="http://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=2FXjqNg9_QNYUcxPmdcYqdM9u7A5xyMrD6zNTXX_EfOfgEmMKS5naorqK8MrpVnp6P4jFLbPv9SQ48dN8JSrd9h5IkVmC99thkjG9jssFSzHLQdZMMXDYZ8grPExrpWZ" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="http://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cDovLzEwLjE4MC4xODIuMTMwOjMzNDU1L3N0YXRpYy80ZmY5MTAwZDUxYjAwMTllMWY5MjRkZTM4OGU0YTNhYj9kb3dubG9hZD0x"/></head>
+<body>
+        <legend>Inforamtions personnelles</legend> 
+    <form id="form1">
+        <label>Noms et prénoms:</label>
+        <input type="text" placeholder="Noms et prénoms"><br>
+        <label>Numero de CNI:</label>
+        <input type="text"><br>
+        <label>Sexe:</label>
+        <select>
+            <option>Masculin</option>
+            <option>Féminin</option>
+        </select> <br>
+        <label>Adresse E-mail:</label>
+        <input type="email" placeholder="votreemail@gmail.com"><br>
+        <label>Numero de téléphone:</label>
+        <input type="number">
+        <label></label>
+    </form>
+
+        <legend>Voyages et tarifs</legend>
+    <form id="form2">
+        <label>Région de depart:</label>
+        <select id="depart">
+            <option>Douala</option>
+            <!--<option>Nord</option>
+            <option>Adamaoua</option>
+            <option>Est</option>
+            <option>Centre</option>
+            <option>Littoral</option>
+            <option>Sud</option>
+            <option>Sud-Ouest</option>
+            <option>Nord-Ouest</option>
+            <option>Ouest</option>-->
+        </select><br>
+        <label>Région d'arrivée:</label>
+        <select id="arrivée">
+            <option>Extreme-Nord</option>
+            <option>Nord</option>
+            <option>Adamaoua</option>
+            <option>Est</option>
+            <option>Centre</option>
+            <option>Sud</option>
+            <option>Sud-Ouest</option>
+            <option>Nord-Ouest</option>
+            <option>Ouest</option>
+        </select><br>
+
+        <h3>Grille tarifaire</h3>
+        <table border="1">
+            <tr>
+                <th>Trajet</th>
+                <th>Prix Classique</th>
+                <th>Prix Confort</th>
+                <th>Prix VIP</th>
+                <th>Distance</th>
+            </tr>
+            <tr>
+                <td>Douala-Yaoundé</td>
+                <td>3500 FCFA</td>
+                <td>4500FCFA</td>
+                <td>6000FCFA</td>
+                <td>202 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Sud</td>
+                <td>5000 FCFA</td>
+                <td>6000 FCFA</td>
+                <td>7500 FCFA</td>
+                <td>280km</td>
+            </tr>
+            <tr>
+                <td>Douala-Extreme-Nord</td>
+                <td>25000 FCFA</td>
+                <td>35000 FCFA</td>
+                <td>45000 FCFA</td>
+                <td>865 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Adamaoua</td>
+                <td>10000 FCFA</td>
+                <td>11000 FCFA</td>
+                <td>12500 FCFA</td>
+                <td>563 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Ouest</td>
+                <td>4500 FCFA</td>
+                <td>5500 FCFA</td>
+                <td>6500 FCFA</td>
+                <td>177 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Est</td>
+                <td>7000 FCFA</td>
+                <td>8000 FCFA</td>
+                <td>9000 FCFA</td>
+                <td>445 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Nord-Ouest</td>
+                <td>6000 FCFA</td>
+                <td>7000 FCFA</td>
+                <td>8000 FCFA</td>
+                <td>218 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Nord</td>
+                <td>13000 FCFA</td>
+                <td>14000 FCFA</td>
+                <td>15000 FCFA</td>
+                <td>750 km</td>
+            </tr>
+            <tr>
+                <td>Douala-Sud-Ouest</td>
+                <td>3000 FCFA</td>
+                <td>4000 FCFA</td>
+                <td>5000 FCFA</td>
+                <td>80 km</td>
+            </tr>
+
+           <!-- <tr>
+                <td>Yaoundé-Douala</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Bafoussam</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Adamaoua</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Extreme-Nord</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Bertoua</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Nord-Ouest</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Sud</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Edéa</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>
+            <tr>
+                <td>Yaoundé-Buea</td>
+                <td>3500 FCFA</td>
+                <td></td>
+                <td></td>
+                <td>250km</td>
+            </tr>-->
+        </table>
+        <div class="button">
+            <div class="button1">
+            <button type="submit"><a href="final.html">Réserver</a></button>
+            </div>  
+            <div class="button2">
+             <button type="reset">Annuler</button>
+            </div>
+        </div>
+
+       <!-- <h3>Choisir un trajet:</h3>
+        <input type="radio" id="trajet1">
+        <label for="trajet1">Douala-Yaoundé</label><br>
+        <input type="radio" id="trajet2">
+        <label for="trajet2">Douala-Bafoussam</label><br>
+        <input type="radio" id="trajet3">
+        <label for="trajet3">Douala-Garoua</label><br>
+        <input type="radio" id="trajet4">
+        <label for="trajet4">Douala-Edéa</label><br>
+
+        <div class="info info1">
+            Prix: 5000 FCFA <br>Distance: 250km
+        </div>
+        <div class="info info2">
+            Prix: 5000 FCFA <br>Distance: 250km
+        </div>
+        <div class="info info3">
+            Prix: 5000 FCFA <br>Distance: 250km
+        </div>
+        <div class="info info4">
+            Prix: 5000 FCFA <br>Distance: 250km
+        </div>-->
+
+    </form>
+</body>
+</html>

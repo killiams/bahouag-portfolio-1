@@ -1,0 +1,248 @@
+ *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        color: white;
+    }
+body {
+    background-color: #0b0c0e;
+}
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 130px;
+    padding: 25px 20px;
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+.log img {
+    width: 200px;
+    height: auto;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+li {
+    list-style: none;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    color: rgb(54, 54, 197);
+    transition: 0.3s;
+}
+#rech {
+    position: relative;
+}
+nav svg {
+    position: absolute;
+    width: 18px;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.connect {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+#connect {
+    right: 2%;
+    margin-right: 10px;
+    padding: 10px;
+    color: #0b0c0e;
+    padding-left: 35px;
+    border-radius: 10px;
+    border: solid blue;
+    text-decoration: none;
+
+}
+.connect svg {
+    width: 30px;
+    height: auto;
+    fill: white;
+}
+#card {
+    fill: blue;
+}
+#conn {
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid;
+    background-color: rgb(54, 54, 197);
+    text-decoration: none;
+    color: white;
+}
+.contain {
+    top: 400px;
+    display: flex;
+    margin: 0%;
+    padding: 0%;
+}
+.img {
+    width: 100%;
+    position: relative;
+}
+.img img {
+    width: 100%;
+    border: 2px;
+    border-radius: 10px;
+    display: block;
+}
+.text {
+    position: absolute;
+    background: transparent;
+    top: 10%;
+    left: 5%;
+    font-size: 23px;
+}
+#int {
+    font-size: 50px;
+    font-weight: bold;
+}
+.tete {
+    background-color: #0b0c0e;
+    padding: 30px;
+    width: 80%;
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.tete select {
+    width: 180px;
+    color: #0b0c0e;
+    padding: 15px;
+    border: 1px solid;
+    text-decoration: none;
+    font-weight: bold;
+}
+.tete button {
+    width: 170px;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+    border: 1px solid;
+    text-decoration: none;
+}
+.marques {
+    padding-left: 80px;
+    padding-right: 20px;
+}
+.voiture {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.voiture figure {
+    width: 210px;
+}
+.voiture figure img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+}
+.grid{
+        display:grid;
+        grid-template-columns: repeat(5, minmax(200px, 1fr));
+        gap:5px;
+        text-align: center;
+        max-width: 1100px;      
+}
+.grid img {
+    width: 50%;
+    height: 50%;
+}
+.logo {
+    background-color: aliceblue;
+    text-align: center;
+    justify-content: center;
+    border-radius: 5px;
+    border: solid;
+    margin: 5px;
+    padding: 10px;
+    height: 100px;
+}
+figcaption {
+    color: #0b0c0e;
+}
+.vedette {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.tit {
+    margin-left: 80px;
+
+}
+.def {
+    display: flex;
+    gap: 20px;
+    animation: defiler 10s linear infinite;
+}
+.def img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 15px;
+}
+@keyframes defiler {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+footer {
+    background-color: rgb(7, 33, 55);
+    color: white;
+    margin: 0;
+    padding: 10px;
+}
+footer .fin {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    font-size: 15px;
+}
+.cop {
+    text-align: center;
+}
+hr {
+    width: 50%;
+    margin: 20px auto;
+}
+@media (max-width: 400px) {
+    footer .fin {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+@media (max-width: 400px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+@media (max-width: 400px) {
+    .contain {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

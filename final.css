@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background: url(assets/aki.jpg) no-repeat fixed;
+    background-position: center;
+    background-size: cover;
+    backdrop-filter: blur(5px);
+    background-color: #058fb9;
+    gap: 16px;
+    font-family: poppins;
+}
+
+header{
+    width: 100%;
+    padding:  25px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: white;
+    box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.2);
+}
+header img {
+    width: 50px;
+    height: auto;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+}
+
+nav ul li a:hover{
+    color: blue;
+    transition: 0.3s;
+}
+.lien a{
+    padding: 15px 20px;
+    border-radius: 25px;
+    border: 1px solid;
+    background-color: red;
+    text-decoration: none;
+    color: #333;
+}
+
+.lien a:hover{
+    color: white;
+    transition: 0.3s;
+    background-color: skyblue;
+}
+
+
+main{
+    margin-top: 32px;
+    text-align: center;
+    color: white;
+}
+.corps{
+    font-size: 20px;
+}
+.corps a{
+    margin-top: 32px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 20px;
+}
+.corps a:hover{
+    margin: auto;
+    background-color: skyblue;
+    color: red;
+}

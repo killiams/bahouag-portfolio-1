@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil Perfect Car</title>
+    <link rel="stylesheet" href="Acc.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: white;
+        }
+        body {
+            background-color: #0b0c0e;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        
+        /* ================= HEADER RÉDUIT ================= */
+        header {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            height: 70px; /* Hauteur réduite */
+            padding: 0 20px;
+            display: flex;
+            background-color: black;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+        .log img {
+            width: 140px; /* Taille logo ajustée */
+            height: auto;
+            display: block;
+        }
+        nav ul {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+        }
+        li {
+            list-style: none;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+        }
+        nav ul li a:hover {
+            color: rgb(54, 54, 197);
+            transition: 0.3s;
+        }
+        #rech {
+            position: relative;
+        }
+        nav svg {
+            position: absolute;
+            width: 15px;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+        }
+        .connect {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        #connect {
+            padding: 8px 10px 8px 35px;
+            color: #0b0c0e;
+            border-radius: 10px;
+            border: 1px solid blue;
+            text-decoration: none;
+            background-color: white;
+            width: 160px;
+        }
+        .connect svg {
+            width: 25px;
+            height: auto;
+            fill: white;
+        }
+        #card {
+            fill: blue;
+        }
+        #conn {
+            padding: 8px 15px;
+            border-radius: 10px;
+            border: 1px solid transparent;
+            background-color: rgb(54, 54, 197);
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+        }
+
+        /* ================= BANNIÈRE & CONTENU ================= */
+        .contain {
+            display: flex;
+            width: 100%;
+        }
+        .img {
+            width: 100%;
+            position: relative;
+        }
+        .img img {
+            width: 100%;
+            height: auto;
+            min-height: 400px;
+            object-fit: cover;
+            border-radius: 0 0 10px 10px;
+            display: block;
+        }
+        .text {
+            position: absolute;
+            background: transparent;
+            top: 10%;
+            left: 5%;
+            font-size: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        #int {
+            font-size: clamp(30px, 5vw, 50px);
+            font-weight: bold;
+        }
+        .tete {
+            background-color: rgba(11, 12, 14, 0.95);
+            padding: 20px;
+            width: 90%;
+            max-width: 1000px;
+            position: absolute;
+            bottom: 5%;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+        .tete select, .tete button {
+            flex: 1 1 180px;
+            color: #0b0c0e;
+            padding: 12px;
+            border: 1px solid #ccc;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .tete button {
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .marques, .tit {
+            padding: 0 20px;
+            max-width: 1200px;
+            margin: 40px auto 20px auto;
+        }
+        .voiture {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 0 20px;
+        }
+        .voiture figure {
+            width: 210px;
+            background: #16181b;
+            border-radius: 10px;
+            overflow: hidden;
+            padding-bottom: 10px;
+        }
+        .voiture figure img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+        .voiture figcaption {
+            padding: 10px;
+            text-align: center;
+        }
+        .voiture figcaption * {
+            color: white;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            text-align: center;
+            width: 100%;
+        }
+        .logo {
+            background-color: aliceblue;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            padding: 15px;
+            height: 110px;
+        }
+        .logo img {
+            max-width: 50px;
+            height: auto;
+        }
+        .logo figcaption {
+            color: #0b0c0e;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .vedette {
+            width: 100%;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        .def {
+            display: flex;
+            gap: 20px;
+            width: max-content;
+            animation: defiler 20s linear infinite;
+        }
+        .def img {
+            width: 200px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        @keyframes defiler {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+
+        /* ================= FOOTER STRUCTURE ================= */
+        footer {
+            background-color: rgb(7, 33, 55);
+            color: white;
+            margin-top: 50px;
+            padding: 40px 20px 20px 20px;
+        }
+        footer .fin {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        footer .mobile-footer-menu {
+            display: none; /* Caché sur desktop */
+        }
+        footer ul li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            color: #ccc;
+        }
+        footer ul li:hover {
+            color: white;
+        }
+        .down img {
+            width: 130px;
+            height: auto;
+            margin-bottom: 5px;
+        }
+        .cop {
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        hr {
+            width: 100%;
+            border: 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin: 30px auto 20px auto;
+        }
+
+        /* ================= RESPONSIVE PETITS ÉCRANS (< 768px) ================= */
+        @media (max-width: 768px) {
+            header {
+                height: auto;
+                flex-direction: column;
+                padding: 15px;
+                gap: 15px;
+            }
+            
+            /* Le Nav devient un menu vertical compact */
+            nav {
+                width: 100%;
+            }
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+                background: #111;
+                padding: 15px;
+                border-radius: 8px;
+                gap: 12px;
+            }
+            nav ul li {
+                width: 100%;
+                text-align: center;
+            }
+            #rech {
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+            #connect {
+                width: 100%;
+            }
+            .connect {
+                width: 100%;
+                justify-content: center;
+            }
+
+            /* Replacement des filtres sous l'image */
+            .tete {
+                position: relative;
+                bottom: 0;
+                left: 0;
+                transform: none;
+                width: 95%;
+                margin: -30px auto 0 auto;
+                box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+            }
+
+            /* Transformation du Footer classique en Menus Déroulants */
+            footer .fin {
+                display: none; /* Cache les colonnes fixes */
+            }
+            footer .mobile-footer-menu {
+                display: block; /* Affiche les menus accordéons */
+                max-width: 500px;
+                margin: 0 auto;
+            }
+            
+            /* Style des menus déroulants HTML (<details>) */
+            details {
+                background-color: rgba(255, 255, 255, 0.05);
+                margin-bottom: 10px;
+                border-radius: 5px;
+                overflow: hidden;
+                border: 1px solid rgba(255,255,255,0.1);
+            }
+            summary {
+                padding: 15px;
+                font-weight: bold;
+                font-size: 16px;
+                cursor: pointer;
+                outline: none;
+                list-style: none;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            summary::after {
+                content: '▼';
+                font-size: 12px;
+                transition: transform 0.2s;
+            }
+            details[open] summary::after {
+                transform: rotate(180deg);
+            }
+            details ul {
+                padding: 15px;
+                background-color: rgba(0, 0, 0, 0.2);
+            }
+            
+            /* Section téléchargement spécifique pour le mobile */
+            .mobile-down {
+                text-align: center;
+                margin-top: 25px;
+            }
+            .mobile-down img {
+                width: 130px;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="log"><img src="IMG-20260520-WA0002.jpg" alt="Logo"></div>
+        <nav>
+            <ul>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Acheter</a></li>
+                <li><a href="#">Vendre</a></li>
+                <li><a href="#">A propos</a></li>
+                <li><a href="#">Contact</a></li>
+                <li id="rech">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440 Clyde360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z"/></svg>
+                    <input id="connect" type="text" placeholder="Rechercher">
+                </li>
+            </ul>
+        </nav>
+        <div class="connect">
+            <a href="#"><svg id="card" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M24 48C10.7 48 0 58.7 0 72C0 85.3 10.7 96 24 96L69.3 96C73.2 96 76.5 98.8 77.2 102.6L129.3 388.9C135.5 423.1 165.3 448 200.1 448L456 448C469.3 448 480 437.3 480 424C480 410.7 469.3 400 456 400L200.1 400C188.5 400 178.6 391.7 176.5 380.3L171.4 352L475 352C505.8 352 532.2 330.1 537.9 299.8L568.9 133.9C572.6 114.2 557.5 96 537.4 96L124.7 96L124.3 94C119.5 67.4 96.3 48 69.2 48L24 48zM208 576C234.5 576 256 554.5 256 528C256 501.5 234.5 480 208 480C181.5 480 160 501.5 160 528C160 554.5 181.5 576 208 576zM432 576C458.5 576 480 554.5 480 528C480 501.5 458.5 480 432 480C405.5 480 384 501.5 384 528C384 554.5 405.5 576 432 576z"/></svg></a>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M463 448.2C440.9 409.8 399.4 384 352 384L288 384C240.6 384 199.1 409.8 177 448.2C212.2 487.4 263.2 512 320 512C376.8 512 427.8 487.3 463 448.2zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320zM320 336C359.8 336 392 303.8 392 264C392 224.2 359.8 192 320 192C280.2 192 248 224.2 248 264C248 303.8 280.2 336 320 336z"/></svg></a>
+            <a href="#" id="conn">Connexion</a>
+        </div>
+    </header>
+
+    <div class="contain">
+        <section class="img">
+            <img src="t.png" alt="Bannière">
+            <div class="text">
+                <p id="int">Offrez-vous le meilleur</p>
+                <p>Achetez & Revendez en toute sécurité</p>
+            </div>
+            <div class="tete">
+                <select>
+                    <option value="">Marques</option>
+                </select>
+                <select>
+                    <option value="">Modèles</option>
+                </select>
+                <select>
+                    <option value="">Prix Max</option>
+                </select>
+                <select>
+                    <option value="">Localisation</option>
+                </select>
+                <button>Rechercher</button>
+            </div>
+        </section>
+    </div>
+
+    <br><br>
+
+    <section class="excep">
+        <div class="voiture">
+            <figure>
+                <img src="Bentley.webp" alt="Bentley">
+                <figcaption><b>Bentley Continental GT</b><br>300.000€</figcaption>
+            </figure>
+            <figure>
+                <img src="Urus.jpeg" alt="Urus">
+                <figcaption><b>Lamborghini Urus S</b><br>230.000€</figcaption>
+            </figure>
+            <figure>
+                <img src="McLaren.jpg" alt="McLaren">
+                <figcaption><b>McLaren 675LT Spider</b><br>350.000€</figcaption>
+            </figure>
+            <figure>
+                <img src="Rolls-roys.jpg" alt="Rolls-Royce">
+                <figcaption><b>Rolls-Roys Phantom VIII</b><br>500.000€</figcaption>
+            </figure>
+            <figure>
+                <img src="Aventador.jpeg" alt="Aventador">
+                <figcaption><b>Lamborghini Aventador SVJ Roadster</b><br>950.000€</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <br><br>
+
+    <section class="marques">
+        <h1>Marques Populaires</h1>
+        <br>
+        <div class="grid">
+            <figure class="logo">
+                <img src="audi.svg" alt="Audi">
+                <figcaption>AUDI</figcaption>
+            </figure>
+            <figure class="logo">
+                <img src="bmw.svg" alt="BMW">
+                <figcaption>BMW</figcaption>
+            </figure>
+            <figure class="logo">
+                <img src="mercedes.svg" alt="Mercedes">
+                <figcaption>MERCEDES</figcaption>
+            </figure>
+            <figure class="logo">
+                <img src="peugeot.svg" alt="Peugeot">
+                <figcaption>PEUGEOT</figcaption>
+            </figure>
+            <figure class="logo">
+                <img src="renault.svg" alt="Renault">
+                <figcaption>RENAULT</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <br><br>
+
+    <div class="tit">
+        <h1>En vedette</h1>
+    </div>
+    <br>
+    <section class="vedette">
+        <div class="def">
+            <img src="ea.jpeg" alt="Car 1">
+            <img src="dr.jpeg" alt="Car 2">
+            <img src="er.jpeg" alt="Car 3">
+            <img src="hf.jpeg" alt="Car 4">
+            <img src="nh.jpeg" alt="Car 5">
+            <img src="qs.jpeg" alt="Car 6">
+            <img src="sq.jpeg" alt="Car 7">
+            <img src="sw.jpeg" alt="Car 8">
+            <img src="rd.jpeg" alt="Car 9">
+            <img src="ea.jpeg" alt="Car 1">
+            <img src="dr.jpeg" alt="Car 2">
+            <img src="er.jpeg" alt="Car 3">
+        </div>
+    </section>
+
+    <br><br>
+
+    <footer>
+        <div class="fin">
+            <div class="propos">
+                <h1>Perfect Car</h1><br>
+                <ul>
+                    <li>Qui sommes nous ?</li>
+                    <li>Contact</li>
+                    <li>Nos services</li>
+                    <li>Aide & FAQ</li>
+                    <li>Politique de confidentialité</li>  
+                </ul>
+            </div>
+            <div class="FAQ">
+                <h1>Catégories</h1><br>
+                <ul>
+                    <li>SUV</li>
+                    <li>Coupés</li>
+                    <li>Sport</li>
+                    <li>Electrique</li>
+                    <li>Hybride</li>
+                </ul>
+            </div>
+            <div class="leg">
+                <h1>Informations légales</h1><br>
+                <ul>
+                    <li>Mentions légales</li>
+                    <li>Politique de confidentialité</li>
+                    <li>Conditions générales</li>
+                </ul>
+            </div>
+            <div class="down">
+                <h1>Télécharger l'application</h1><br>
+                <ul>
+                    <li><img src="appli-android.63bb4914.svg" alt="Android"></li>
+                    <li><img src="appli-ios.468ef9e1.svg" alt="iOS"></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mobile-footer-menu">
+            <details>
+                <summary>Perfect Car</summary>
+                <ul>
+                    <li>Qui sommes nous ?</li>
+                    <li>Contact</li>
+                    <li>Nos services</li>
+                    <li>Aide & FAQ</li>
+                    <li>Politique de confidentialité</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Catégories</summary>
+                <ul>
+                    <li>SUV</li>
+                    <li>Coupés</li>
+                    <li>Sport</li>
+                    <li>Electrique</li>
+                    <li>Hybride</li>
+                </ul>
+            </details>
+            <details>
+                <summary>Informations légales</summary>
+                <ul>
+                    <li>Mentions légales</li>
+                    <li>Politique de confidentialité</li>
+                    <li>Conditions générales</li>
+                </ul>
+            </details>
+            <div class="mobile-down">
+                <img src="appli-android.63bb4914.svg" alt="Android">
+                <img src="appli-ios.468ef9e1.svg" alt="iOS">
+            </div>
+        </div>
+
+        <div class="cop">
+            <hr>
+            <p>Copyright ® Groupe <b>Perfect Car</b> - Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>

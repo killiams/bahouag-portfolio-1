@@ -1,0 +1,79 @@
+ *{
+            margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        }
+        body {
+            background-image: url(IMG-20260421-WA0140.jpg);
+            background-size: cover;
+            backdrop-filter: blur(5px); 
+            min-height: 100vh;
+            background-position: center;
+        }
+        header{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 25px 20px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+header img {
+    width: 50px;
+    height: auto;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+}
+
+nav ul li a:hover{
+    color: blue;
+    transition: 0.3s;
+}
+
+.lien a{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid;
+    background-color: red;
+    text-decoration: none;
+    color: #333;
+}
+
+.lien a:hover{
+    color: blue;
+    transition: 0.3s;
+    background-color: skyblue;
+}
+h1 {
+    text-align: center;
+}
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    text-align: center;
+}
+.container {
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

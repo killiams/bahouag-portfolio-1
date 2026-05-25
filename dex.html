@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dex.css">
+</head>
+<body>
+    <header>
+        <img src="IMG-20260422-WA0010.jpg" alt="">
+        <nav>
+            <ul>
+                <li><a href="dex.html">Réservations</a></li>
+                <li><a href="Apropos.html">A propos</a></li>
+                <li><a href="mailto:ibrahimabdoulkader2024@gmail.com">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="lien">
+            <a href="GO.html">S'inscrire</a>
+            <a href="connexion.html">Se connecter</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="gauche">
+            <p>Réservez facilement votre billet sans problème et voyagez en toute sécurité partout au Cameroun.</p>
+        </div>
+        <form action="bus 2.html">
+        <div class="reservation">
+            <label>Ville de départ</label>
+            <select id="villedepart" required>
+               <option>Douala</option>
+               <option>Yaoundé</option>
+               <option>Edéa</option>
+            </select><br>
+            <label>Ville d'arrivée</label>
+            <select id="villearrivé" required>
+               <option>Yaoundé</option>
+               <option>Ngaoundéré</option>
+               <option>Maroua</option>
+               <option>Garoua</option>
+               <option>Bafoussam</option>
+               <option>Bamenda</option> 
+               <option>Edéa</option>
+               <option>Bertoua</option>
+               <option>Buéa</option>
+            </select><br>
+            <label>Date de voyage</label>
+            <input type="date" id="datevoyage" required><br>
+            </div>  
+        </div><br>
+      <!---  <button onclick="allerReservation">RESERVER</button>-->
+      <button type="submit">Réserver</button> 
+       </form>
+    </main>
+</body>
+</html>

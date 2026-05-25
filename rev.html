@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="rev.css">
+</head>
+<body>
+    <header>
+        <img src="IMG-20260422-WA0010.jpg" alt="">
+        <nav>
+            <ul>
+                <li><a href="reservation.html">Réservations</a></li>
+                <li><a href="Apropos.html">A propos</a></li>
+                <li><a href="mailto:ibrahimabdoulkader2024@gmail.com">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="lien"><a href="connexion.html">Se conecter</a></div>
+    </header>
+
+    <main>
+    <form action="final.html" id="form-1">
+
+        <h3>Informations du client</h3>
+        <label>Noms et prénoms</label>
+        <input type="text" placeholder="Noms et prénoms" required><br>
+        <label>Numéro de la CNI</label>
+        <input type="text"  placeholder="Numéro de la CNI"><br>
+        <label>Sexe</label>
+        <select>
+            <option>Masculin</option>
+            <option>Féminin</option>
+        </select><br>
+        <label>Adresse e-mail</label>
+        <input type="email"  placeholder="email@gmail.com"><br>
+        <label>Numéro de téléphone</label>
+        <input type="tel" placeholder="+2376XXXXXXXX"  pattern="\+237[6][0-9]{8}" name="" id=""><br>
+        <label>Nombre de place</label>
+        <input type="number" value="1" required><br>
+        <button type="submit">Réserver</button>
+    </form><br><br>
+
+  <!--  <form id="form-2">
+        <label>Ville de départ</label>
+        <select>
+            <option>Douala</option>
+        </select><br>
+        <label>Ville d'arrivée</label>
+        <select>
+            <option>Yaoundé</option>
+            <option>Ngaoundéré</option>
+            <option>Maroua</option>
+            <option>Garoua</option>
+            <option>Bafoussam</option>
+            <option>Bamenda</option>
+            <option>Edéa</option>
+            <option>Bertoua</option>
+            <option>Buéa</option>
+        </select><br>
+        <h4>Choix du voyage</h4>
+        <input type="radio"  name="Choix"  value="1">Douala-Yaoundé<br>
+        <input type="radio"  name="Choix"  value="2">Douala-Ngaoundéré<br>
+        <input type="radio"  name="Choix" value="3">Douala-Maroua<br>
+        <input type="radio"  name="Choix"  value="4">Douala-Garoua<br>
+        <input type="radio"  name="Choix" value="5">Douala-Bafoussam<br>
+        <input type="radio"  name="Choix" value="6">Douala-Bamenda<br>
+        <input type="radio"  name="Choix" value="7">Douala-Edéa<br>
+        <input type="radio"  name="Choix" value="8">Douala-YBertoua<br>
+        <input type="radio"  name="Choix" value="9">Douala-Buéa<br>
+    <div class="button">
+        <button type="submit"> <a href="final.html">RESERVER</a></button>
+        <button type="submit">ANNULER</button>
+    </div>
+    </form>-->
+    </main>
+</body>
+</html>
